@@ -23,3 +23,5 @@ export default async function handler(request) {
   headers.set('Cache-Control', 'private, no-store');
   return new Response(response.body, { status: response.status, headers });
 }
+
+export const config = { path: ["/", "/sample.jpg", "/api/status", "/api/stage"] };
